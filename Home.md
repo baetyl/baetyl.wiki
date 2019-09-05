@@ -1,1 +1,1 @@
-Welcome to the openedge wiki!
+Welcome to the BAETYL wiki!
