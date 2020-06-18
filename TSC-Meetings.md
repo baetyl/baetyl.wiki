@@ -5,3 +5,7 @@ Zoom: [https://zoom.us/j/99027308135](https://zoom.us/j/99027308135)
 20200508 - [slide](https://github.com/baetyl/baetyl/wiki/slides/20200508.pdf)
 
 20200521 - [slide](https://github.com/baetyl/baetyl/wiki/slides/20200521.pdf)
+
+20200611 - [slide](https://github.com/baetyl/baetyl/wiki/slides/20200611.pdf)
+
+20200618 - [slide](https://github.com/baetyl/baetyl/wiki/slides/20200618.pdf)
